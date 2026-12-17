@@ -1,5 +1,7 @@
 # Smart Parking Detection & Valet Guidance
 
+[Streamlit source](parking_app.py) · [Processed example](output/smart_parking_avp.mp4) · [Related dashcam detector](https://github.com/mohammedkhadirkhadrijk8-max/ADAS-Object-Detection.-main)
+
 An interactive Streamlit application that analyzes parking-lot video, estimates occupied and available spaces, and highlights a suggested valet target. It combines configurable parking-bay geometry with YOLOv8 vehicle tracking and image-based cues designed to help detect cars across a range of colors and contrast levels.
 
 ## Demo
